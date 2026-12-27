@@ -1,0 +1,12 @@
+{
+  "name": "tightship",
+  "description": "A lead-agent playbook for large coding and research projects: when to delegate, how to brief, how to verify, and how to hand off, with token cost as a first-class constraint.",
+  "version": "0.1.0",
+  "author": {
+    "name": "fmdcmota",
+    "url": "https://github.com/fmdcmota"
+  },
+  "homepage": "https://github.com/fmdcmota/tightship",
+  "repository": "https://github.com/fmdcmota/tightship",
+  "keywords": ["agents", "subagents", "orchestration", "workflow", "context-engineering"]
+}

@@ -1,0 +1,32 @@
+{
+  "project": "<project name>",
+  "updated": "<YYYY-MM-DD>",
+  "quick_check": "<one command that shows the project is healthy>",
+  "statuses": ["todo", "doing", "blocked", "done", "verified", "dropped"],
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "<verb + object>",
+      "role": "lead",
+      "status": "todo",
+      "deps": [],
+      "write_set": [],
+      "acceptance": "<how we know it is done: a command, a test name, or a check>",
+      "criteria": ["A1"],
+      "evidence": "",
+      "notes": ""
+    },
+    {
+      "id": "T2",
+      "title": "<verb + object>",
+      "role": "implementer",
+      "status": "todo",
+      "deps": ["T1"],
+      "write_set": ["<path/to/file>"],
+      "acceptance": "<command> passes",
+      "criteria": ["A1", "A2"],
+      "evidence": "",
+      "notes": ""
+    }
+  ]
+}

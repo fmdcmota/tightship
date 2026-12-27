@@ -1,0 +1,15 @@
+{
+  "name": "fmdcmota",
+  "description": "Plugins by fmdcmota",
+  "owner": {
+    "name": "fmdcmota",
+    "url": "https://github.com/fmdcmota"
+  },
+  "plugins": [
+    {
+      "name": "tightship",
+      "source": "./",
+      "description": "A lead-agent playbook for large coding and research projects: when to delegate, how to brief, how to verify, and how to hand off, with token cost as a first-class constraint."
+    }
+  ]
+}
